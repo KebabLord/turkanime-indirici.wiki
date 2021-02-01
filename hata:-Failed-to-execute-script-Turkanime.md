@@ -8,6 +8,7 @@ Eğer bu hatayı alıyorsanız uygulama firefox'u bulamıyor demektir. Firefox'u
 ![copy](https://u.teknik.io/gmS6V.png)
 
  - Başlata ya da Ctrl+R ile açtığınız çalıştır uygulamasına `SystemPropertiesAdvanced.exe` yazıp Gelişmiş sistem ayarlarını açın
+
 ![run](https://u.teknik.io/fJe4u.png)
 
  - Değişkenler butonuna tıklayın
