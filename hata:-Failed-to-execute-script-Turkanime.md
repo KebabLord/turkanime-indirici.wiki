@@ -3,9 +3,9 @@
 
 Eğer bu hatayı alıyorsanız uygulama firefox'u bulamıyor demektir. Firefox'u silip yeniden kurmak sorunu çözebilir. Daha kesin ve kolay bir çözüm istiyorsanız Firefox'u sistem path'ına ekleyin. Sistem path'ına eklemek için:
 
-- Firefox'un konumunu kopyalayın
+- Firefox'un bulunduğu klasörün dizini kopyalayın
 
-![copy](https://u.teknik.io/gmS6V.png)
+![copy](https://u.teknik.io/Zze9a.png)
 
  - Başlata ya da Ctrl+R ile açtığınız çalıştır uygulamasına `SystemPropertiesAdvanced.exe` yazıp Gelişmiş sistem ayarlarını açın
 
@@ -19,6 +19,6 @@ Eğer bu hatayı alıyorsanız uygulama firefox'u bulamıyor demektir. Firefox'u
 
 ![run3](https://u.teknik.io/BEf5g.png)
 
-- Firefox'un konumunu yapıştırın ve işlem tamamdır
+- Firefox'un bulunduğu klasörün konumunu yapıştırın ve işlem tamamdır
 
-![run4](https://u.teknik.io/7aID8.png)
+![run4](https://u.teknik.io/tCBOm.png)
