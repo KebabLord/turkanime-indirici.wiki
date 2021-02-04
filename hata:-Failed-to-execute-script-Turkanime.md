@@ -7,15 +7,15 @@ Eğer bu hatayı alıyorsanız uygulama firefox'u bulamıyor demektir. Firefox'u
 
 ![copy](https://u.teknik.io/Zze9a.png)
 
- - Başlata ya da Ctrl+R ile açtığınız çalıştır uygulamasına `SystemPropertiesAdvanced.exe` yazıp Gelişmiş sistem ayarlarını açın
+ - Başlata ya da Ctrl+R ile açtığınız çalıştır uygulamasına `SystemPropertiesAdvanced.exe` yazıp Sistem Özelliklerini açın
 
 ![run](https://u.teknik.io/fJe4u.png)
 
- - Değişkenler butonuna tıklayın
+ - Ortam değişkenleri butonuna tıklayın
 
 ![run2](https://u.teknik.io/go4DH.png)
 
- - Path'ı seçip edit'e tıklayın
+ - Kullanıcı veya sistem değişiklikleri bölümünde PATH'ı seçip düzenleye tıklayın
 
 ![run3](https://u.teknik.io/BEf5g.png)
 
