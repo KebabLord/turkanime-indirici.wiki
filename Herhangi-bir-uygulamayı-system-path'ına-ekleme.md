@@ -1,9 +1,4 @@
-# Bu hata versiyon 6'da giderilmiştir.
-
-## Hata 4088
-![Hata Resmi](https://u.teknik.io/ZbTZL.png)
-
-Eğer bu hatayı alıyorsanız uygulama firefox'u bulamıyor demektir. Firefox'u silip yeniden kurmak sorunu çözebilir. Daha kesin ve kolay bir çözüm istiyorsanız Firefox'u sistem path'ına ekleyin. Sistem path'ına eklemek için:
+Örneğin Firefox'u sistem path'ına eklemek için:
 
 - Firefox'un bulunduğu klasörün dizini kopyalayın
 
