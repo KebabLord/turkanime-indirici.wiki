@@ -1,7 +1,4 @@
 # TürkAnimu İndirici - Kılavuz
-Bu scriptin veya kodun veya programın, her ne derseniz, başlıca özellikleri:
 
- - Yığın ve tekil anime indirme otomasyonu
- - Anime izleme ve izlerken kaydetme
- - Uygulama içinden arama yapmak ve çözünürlük seçebilmek
-
+* ### [API Dökümantasyonu](https://github.com/KebabLord/turkanime-indirici/wiki/T%C3%BCrkAnimu-API-D%C3%B6k%C3%BCmantasyonu)
+* ### [Gereksinimleri Manuel Kurmak](https://github.com/KebabLord/turkanime-indirici/wiki/Gereksinimleri-Manuel-Kurmak)
