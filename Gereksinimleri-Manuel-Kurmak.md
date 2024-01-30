@@ -1,6 +1,6 @@
 Herhangi bir sebepten dolayı script gereksinimleri kendi indirmeyi başaramaz veya siz kendiniz manuel olarak yapmak isterseniz diye gereksinimleri ve kurulumlarını kabaca açıklayalım.
 
-### Gereksinimler:
+## Gereksinimler:
 ```md
 * geckodriver    Selenium'un firefox ile iletişim kurabilmesi için.
 * mpv            Videoların oynatılabilmesi için.
