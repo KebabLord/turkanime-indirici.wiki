@@ -1,0 +1,26 @@
+Herhangi bir sebepten dolayı script gereksinimleri kendi indirmeyi başaramaz veya siz kendiniz manuel olarak yapmak isterseniz diye gereksinimleri ve kurulumlarını kabaca açıklayalım.
+
+### Gereksinimler:
+```md
+* geckodriver    Selenium'un firefox ile iletişim kurabilmesi için.
+* mpv            Videoların oynatılabilmesi için.
+* yt-dlp         (v8) Mpv'nin videoları oynatabilmesi ve videoları indirebilmemiz için.
+* youtube-dl     (v7) yt-dlp ile aynı işlevi görüyor, v8 kullanıyorsanız gereksizdir.
+```
+
+## Windows'ta gereksinimleri manuel kurmak.
+geckodriver.exe: https://github.com/mozilla/geckodriver/releases
+sürüm 8'i kullanıyorsanız yt-dlp.exe: https://github.com/yt-dlp/yt-dlp/releases
+sürüm 7'yi kullanıyorsanız youtube-dl: https://github.com/ytdl-org/youtube-dl/releases
+sayfalarından son sürümlerini indirebilirsiniz. youtube-dl kullanacaksanız [vcredist_x86](https://www.microsoft.com/en-us/download/details.aspx?id=40784)'yı da kurmalısınız.
+
+MPV'yi sourceforge'dan indirmelisiniz: https://sourceforge.net/projects/mpv-player-windows/files/
+
+Gereksinimleri indirdikten sonra exe veya pip sürümünü kullanıyorsanız C:\Users\Kullanıcı Adın\TurkAnimu\ klasörüne veya sistem PATH'ında olan bir klasöre, source kodu versiyonunu kullanıyorsanız da repo'nun içine taşımalısınız ki script bu yazılımlara erişebilsin.
+
+## Linux'ta gereksinimleri kurmak.
+```sh
+sudo apt install mpv # Mpv'yi kur
+pip install yt_dlp # yt_dlp'yi kur
+# uygun geckodriver binary'sini github'dan indirdikten sonra $PATH içindeki klasörlerden birine taşıyın
+```
