@@ -1,8 +1,7 @@
 Script'i çalıştırmak için 3 yol mevcut:
 
 # Hazır exe ile çalıştırmak
-Windows'taysanız önceden derlenmiş hazır EXE sürümlerinden birini indirip çalıştırabilirsiniz
-https://github.com/KebabLord/turkanime-indirici/releases
+Windows'taysanız önceden derlenmiş hazır EXE sürümlerinden birini [buradan](https://github.com/KebabLord/turkanime-indirici/releases) indirip çalıştırabilirsiniz.
 
 # Pip ile kurmak
 Bilgisayarınızda python yüklüyse pip paket yöneticisi ile kurabilirsiniz:
