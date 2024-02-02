@@ -9,15 +9,11 @@ Herhangi bir sebepten dolayı script gereksinimleri kendi indirmeyi başaramaz v
 ```
 
 ## Windows'ta gereksinimleri manuel kurmak.
-geckodriver.exe: https://github.com/mozilla/geckodriver/releases
-
-sürüm 8'i kullanıyorsanız yt-dlp.exe: https://github.com/yt-dlp/yt-dlp/releases
-
-sürüm 7'yi kullanıyorsanız youtube-dl: https://github.com/ytdl-org/youtube-dl/releases
-
-youtube-dl kullanacaksanız [vcredist_x86](https://www.microsoft.com/en-us/download/details.aspx?id=40784)'yı da kurmalısınız.
-
-Windows'ta MPV'yi sourceforge'dan indirebilirsiniz: https://sourceforge.net/projects/mpv-player-windows/files/
+* geckodriver.exe: https://github.com/mozilla/geckodriver/releases
+* sürüm 8'i kullanıyorsanız yt-dlp.exe: https://github.com/yt-dlp/yt-dlp/releases
+* sürüm 7'yi kullanıyorsanız youtube-dl: https://github.com/ytdl-org/youtube-dl/releases
+* youtube-dl kullanacaksanız [vcredist_x86](https://www.microsoft.com/en-us/download/details.aspx?id=40784)'yı da kurmalısınız.
+* Windows'ta MPV'yi sourceforge'dan indirebilirsiniz: https://sourceforge.net/projects/mpv-player-windows/files/
 
 Gereksinimleri indirdikten sonra exe veya pip sürümünü kullanıyorsanız C:\Users\Kullanıcı Adın\TurkAnimu\ klasörüne veya sistem PATH'ında olan bir klasöre, source kodu versiyonunu kullanıyorsanız da repo'nun içine taşımalısınız ki script bu yazılımlara erişebilsin.
 
