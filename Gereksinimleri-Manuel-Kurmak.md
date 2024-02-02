@@ -17,7 +17,7 @@ sürüm 7'yi kullanıyorsanız youtube-dl: https://github.com/ytdl-org/youtube-d
 
 youtube-dl kullanacaksanız [vcredist_x86](https://www.microsoft.com/en-us/download/details.aspx?id=40784)'yı da kurmalısınız.
 
-MPV'yi sourceforge'dan indirmelisiniz: https://sourceforge.net/projects/mpv-player-windows/files/
+Windows'ta MPV'yi sourceforge'dan indirebilirsiniz: https://sourceforge.net/projects/mpv-player-windows/files/
 
 Gereksinimleri indirdikten sonra exe veya pip sürümünü kullanıyorsanız C:\Users\Kullanıcı Adın\TurkAnimu\ klasörüne veya sistem PATH'ında olan bir klasöre, source kodu versiyonunu kullanıyorsanız da repo'nun içine taşımalısınız ki script bu yazılımlara erişebilsin.
 
