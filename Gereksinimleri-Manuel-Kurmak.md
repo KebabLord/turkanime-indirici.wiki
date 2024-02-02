@@ -10,9 +10,12 @@ Herhangi bir sebepten dolayı script gereksinimleri kendi indirmeyi başaramaz v
 
 ## Windows'ta gereksinimleri manuel kurmak.
 geckodriver.exe: https://github.com/mozilla/geckodriver/releases
+
 sürüm 8'i kullanıyorsanız yt-dlp.exe: https://github.com/yt-dlp/yt-dlp/releases
+
 sürüm 7'yi kullanıyorsanız youtube-dl: https://github.com/ytdl-org/youtube-dl/releases
-sayfalarından son sürümlerini indirebilirsiniz. youtube-dl kullanacaksanız [vcredist_x86](https://www.microsoft.com/en-us/download/details.aspx?id=40784)'yı da kurmalısınız.
+
+youtube-dl kullanacaksanız [vcredist_x86](https://www.microsoft.com/en-us/download/details.aspx?id=40784)'yı da kurmalısınız.
 
 MPV'yi sourceforge'dan indirmelisiniz: https://sourceforge.net/projects/mpv-player-windows/files/
 
