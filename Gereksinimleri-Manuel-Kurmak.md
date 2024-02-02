@@ -22,7 +22,7 @@ Gereksinimleri indirdikten sonra exe veya pip sürümünü kullanıyorsanız C:\
 
 ## Linux'ta gereksinimleri kurmak.
 ```sh
-sudo apt install mpv # Mpv'yi kur
-pip install yt_dlp # yt_dlp'yi kur
+sudo apt install mpv aria2c
+pip install yt_dlp
 # uygun geckodriver binary'sini github'dan indirdikten sonra $PATH içindeki klasörlerden birine taşıyın
 ```
