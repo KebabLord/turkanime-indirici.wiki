@@ -1,4 +1,5 @@
-Herhangi bir sebepten dolayı script gereksinimleri kendi indirmeyi başaramaz veya siz kendiniz manuel olarak yapmak isterseniz diye gereksinimleri ve kurulumlarını kabaca açıklayalım.
+Eğer windows'taysanız scripti başlattığınız anda script gereksinimleri kendisi kurmaya çalışacaktır.
+Fakat herhangi bir sebepten dolayı script gereksinimleri kendi indirmeyi başaramaz veya siz kendiniz manuel olarak yapmak isterseniz diye gereksinimleri ve manuel kurulumlarını burada kabaca açıklayalım.
 
 ## Gereksinimler
 ```md
