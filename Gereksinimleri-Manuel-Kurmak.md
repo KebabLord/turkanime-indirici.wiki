@@ -32,4 +32,8 @@ sudo apt install mpv aria2c
 pip install yt_dlp
 # Sonra da uygun geckodriver binary'sini github'dan indirdikten sonra $PATH içindeki klasörlerden birine taşıyabilirsiniz
 ```
-Geckodriverı nasıl kuracağınızı bilmiyorsanız: https://www.baeldung.com/linux/geckodriver-installation#github-repository
+Geckodriverı nasıl kuracağınızı bilmiyorsanız:
+- https://askubuntu.com/a/871077
+- https://www.baeldung.com/linux/geckodriver-installation#github-repository
+
+Sonra da script'i `turkanime` komutunu çalıştırarak başlatabilirsiniz.
