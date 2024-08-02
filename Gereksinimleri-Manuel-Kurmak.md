@@ -20,9 +20,16 @@ Fakat herhangi bir sebepten dolayı script gereksinimleri kendi indirmeyi başar
 
 Gereksinimleri indirdikten sonra exe veya pip sürümünü kullanıyorsanız C:\Users\Kullanıcı Adın\TurkAnimu\ klasörüne veya sistem PATH'ında olan bir klasöre, source kodu versiyonunu kullanıyorsanız da repo'nun içine taşımalısınız ki script bu yazılımlara erişebilsin.
 
-## Linux'ta gereksinimleri kurmak.
+## Linux'ta kurulum.
+Pip ile turkanime-cli paketini kuralım
+```sh
+pip install turkanime-cli
+```
+
+Gereksinimleri kuralım
 ```sh
 sudo apt install mpv aria2c
 pip install yt_dlp
-# uygun geckodriver binary'sini github'dan indirdikten sonra $PATH içindeki klasörlerden birine taşıyın
+# Sonra da uygun geckodriver binary'sini github'dan indirdikten sonra $PATH içindeki klasörlerden birine taşıyabilirsiniz
 ```
+Geckodriverı nasıl kuracağınızı bilmiyorsanız: https://www.baeldung.com/linux/geckodriver-installation#github-repository
