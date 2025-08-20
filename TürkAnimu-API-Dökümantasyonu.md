@@ -1,25 +1,11 @@
 Script ile terminalden video izlemek / indirmek ilgini çekmiyorsa ve yalnızca kütüphaneyi kendi sistemine entegre etmek için buradaysan doğru yerdesin.
 
-# 1. Selenium
-Başlamadan önce, script'in neden selenium'a ihtiyaç duyduğunu belirtmekte fayda var.
-TürkAnime yıllardır cloudflare ile korunuyor ve V2 koruma aktif edildiği için standart http talepleriyle siteye erişilemiyor, bu da bir webdriver kullanmayı zorunlu hale getiriyor. Ancak üzülme, selenium aracılığıyla site'ye ulaştıktan sonra script kalan işi ajax.get talepleri göndererek yerine getiriyor ve bu da bize yüksek bir hız sağlıyor. Tek tek bütün o butonlara tıklayacağımızı düşünmemiştin umarım.
+<ins>**UFAK BİR NOT:**</ins> 
+Sürüm 9.0.0'dan itibaren, script request'leri artık selenium kullanmadan yapmaktadır.
+Siz yine de selenium versiyonunu kullanmak, veya o versiyona ilişkin dökümantasyona ulaşmak istiyorsanız eski dökümantasyon [bu sayfadadır.](https://gist.github.com/KebabLord/b6ab4d9f87dce71e87c2467d901be6c3)
 
-Script'i kullanabilmek için ilk olarak webdriver'ı başlatmak gerekiyor.
-Sayfanın hızlı yüklenmesi için default olarak CSS ve her türlü medya devre dışı.
-```py
-import turkanime_api as ta
-driver = ta.create_webdriver()
-```
-Webdriver'ı başlatabileceğiniz opsiyonel parametreler:
-```py
-def create_webdriver(
-    options=None,      # selenium.webdriver.firefox.options.Options
-    headless=True,     # Webdriver'ın görünürlüğü
-    firefox_path=None, # Firefox.exe dizin yolu
-    preload_ta=True    # Webdriver yaratılır yaratılmaz türkanime'ye bağlan
-):
-```
-# 2. Anime, Bolum ve Video objeleri
+
+# Anime, Bolum ve Video objeleri
 ### Anime objesi
 ```py
 class Anime:
@@ -40,7 +26,7 @@ class Anime:
 Bir Anime serisinin açıklaması, oylaması, preview görseli gibi bileşenlerine "info" özniteliği ile erişebilirsin. 
 ```py
 # Burada 2. parametre animenin "yakusoku-no-neverland" biçimindeki slug'ı yada urls'i olmaladır.
->>> naruto = ta.Anime(driver,"naruto")
+>>> naruto = ta.Anime("naruto")
 >>> print(naruto.info)
 {'Anime Türü': ['Dövüş Sanatları',
                 'Aksiyon',
@@ -77,9 +63,9 @@ Bölüme dair yüklenmiş tüm videoların, playerların ve fansubların sakland
 Anime objesinden yola çıkılarak yaratılabilir veya direk bölüm'ün slug'ı aracılığıyla da oluşturulabilir.
 ```py
 # Yani bunu yapmakla:
->>> bolum3 = ta.Anime(driver,"naruto").bolumler[2]
+>>> bolum3 = ta.Anime("naruto").bolumler[2]
 # Bunu yapmak aynı:
->>> bolum3 = ta.Bolum(driver,"naruto-3-bolum")
+>>> bolum3 = ta.Bolum("naruto-3-bolum")
 ```
 Tek farkı eğer 2. şekilde yaratırsanız bolum objesi bir ebeveyn tarafından yaratılmadığı için Anime objesine `bolum3.anime` şeklinde ulaşamazsınız.
 
