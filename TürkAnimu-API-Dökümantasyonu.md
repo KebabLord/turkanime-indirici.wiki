@@ -21,6 +21,10 @@ class Anime:
     - bolumler: Anime bölümlerinin [bolum1:Bolum,bolum2:Bolum,] formatında obje listesi.
     - info: Anime sayfasından parse'lanan özet,kategori,stüdyo gibi meta bilgileri içeren dict.
     - parse_fansubs: Bolum objesi yaratılırken fansubları da parse'lamasını belirt.
+
+    Metodlar (hepsi statik):
+    - arama_yap(str) : [(slug, title),] formatında anime arama sonuçlarını döndürür
+    - get_bolum_listesi() : [(slug, title),] formatında tüm animelerin listesini döndürür. [PROBLEMLİ ÇALIŞIYOR DEPRECATED]
     """
 ```
 Bir Anime serisinin açıklaması, oylaması, preview görseli gibi bileşenlerine "info" özniteliği ile erişebilirsin. 
