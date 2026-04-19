@@ -49,11 +49,11 @@ Script'i her kullanmak istediğinizde termux'u açmalı ve `turkanime` komutunu 
 Termux'taki yukarı aşağı ok tuşlarıyla navigasyon sağlayabilir, enter tuşuyla seçim yapabilirsiniz, indireceğiniz bölümleri indirilmek üzere işaretlemek için boşluk tuşuna basmalısınız.
 
 Termux'un arkaplanda batarya tasarrufu cart curt için öldürülmemesi için "Acquire wakelock" tuşuyla arkaplanda çalışmayı aktive edebilirsiniz.
-<img  height="400" alt="image" src="https://github.com/user-attachments/assets/d8ddca63-042a-47bf-8bf0-f504e6e5a657" />
+<br><img  height="400" alt="image" src="https://github.com/user-attachments/assets/d8ddca63-042a-47bf-8bf0-f504e6e5a657" />
 
 
 # Video İzleme
-Yukarıdaki tüm adımları tamamladığınızda video indirebilir hale geliyor olsanızda script içinden videoyu indirmeden izle özelliğini kullanmaya çalıştığınızda script hata verip kendini kapatacaktır. Bu sorunu çözmek için termux'a bir görsel desktop arayüzü kurmanız ardından bu görsel arayüze VNC ile falan bağlanmanız gerekiyor, extra meşakatli bir iş ama buraya başlangıç noktası olsun diye referansı bırakıyorum:
+Yukarıdaki tüm adımları tamamladığınızda video indirebilir hale geliyor olsanızda script içinden videoyu indirmeden izle özelliğini kullanmaya çalıştığınızda script hata verip kendini kapatacaktır. Bu sorunu çözmek için termux'a bir görsel desktop arayüzü kurmanız ardından bu görsel arayüze VNC ile falan bağlanmanız gerekiyor, extra meşakatli bir iş ama buraya başlangıç noktası olsun diye referansı bırakıyorum:<br>
 https://wiki.termux.com/wiki/Graphical_Environment
 
 
