@@ -34,7 +34,7 @@ O yüzden sdcard'a indirme yapmak üzere ayarlamalıyız.
 ```
 # Bu komutla script'i başlatabilirsiniz:
 turkanime
-# Script'i açtıktan sonra kapatmalısınız.
+# Script'i açtıktan sonra kapatmalı ve termux'u yeniden başlatmalısınız ki dosya ayarlarınız geçerli olsun.
 ```
 * Adım 3: İndirme dizinini değişmek için şu komutu çalıştırmalısınız:
 ```
