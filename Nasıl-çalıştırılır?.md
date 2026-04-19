@@ -21,5 +21,5 @@ py -m pip install -r requirements.txt
 py -m turkanime_api.cli
 ```
 
-Script sisteminizde yt-dlp, aria2c, mpv ve firefox'a ihtiyaç duyuyor.
+Script sisteminizde yt-dlp, aria2c ve mpv'ye ihtiyaç duyuyor.
 Manuel olarak kurmak isterseniz [bu sayfayı](https://github.com/KebabLord/turkanime-indirici/wiki/Gereksinimleri-Manuel-Kurmak) inceleyebilirsiniz.
