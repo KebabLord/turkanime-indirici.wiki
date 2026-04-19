@@ -4,7 +4,7 @@ Fakat herhangi bir sebepten dolayı script gereksinimleri kendi indirmeyi başar
 ## Gereksinimler
 ```md
 * mpv            Videoların oynatılabilmesi için.
-* yt-dlp         (v8) Mpv'nin videoları oynatabilmesi ve videoları indirebilmemiz için.
+* yt-dlp         Mpv'nin videoları oynatabilmesi ve videoları indirebilmemiz için.
 * aria2c         İndirme işlemini aynı IDM gibi hızlandırabilmek için
 ```
 
