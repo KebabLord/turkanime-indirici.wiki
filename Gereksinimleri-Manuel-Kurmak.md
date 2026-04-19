@@ -18,7 +18,17 @@ Gereksinimleri indirdikten sonra exe veya pip sürümünü kullanıyorsanız C:\
 ## Linux'ta kurulum.
 Pip ile turkanime-cli paketini kurabilirsiniz:
 ```sh
-pip install turkanime-cli --break-system-packages
-sudo apt install mpv aria2c python3-tk
+$ sudo apt install mpv aria2c python3-tk
+$ pip install turkanime-cli --break-system-packages
+# Ardından script'i turkanime komutuyla başlatabilirsiniz:
+$ turkanime
+```
 
-Sonra da script'i `turkanime` komutunu çalıştırarak başlatabilirsiniz.
+Veya source koddan çalıştırmak isterseniz:
+```sh
+$ sudo apt install mpv aria2c python3-tk
+$ git clone https://github.com/Kebablord/turkanime-indirici
+$ cd turkanime-indirici
+$ pip install -r requirements.txt --break-system-packages
+$ python3 -m turkanime_api.cli # Bu şekilde scripti başlatabilirsiniz.
+```
